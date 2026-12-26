@@ -1,0 +1,1 @@
+var e=new URL(`v2315-DYML-58-.webp`,import.meta.url).href;export{e as default};
